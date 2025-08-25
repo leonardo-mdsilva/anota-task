@@ -1,0 +1,15 @@
+nome da base de dados 
+
+projeto.db 
+
+
+tabelas 
+
+tarefas 
+ID INTEGER PRIMARY KEY AUTOINCREMENT
+titulo text not null,
+descricao text,
+prioridade
+status 
+data_criacao
+data_conclusao 
